@@ -46,6 +46,11 @@ artifacts-monorepo/
 - Pages: Home, Shop, Product Detail, Cart, Dashboard, Login, Register
 - Noto Kufi Arabic font for crisp Arabic typography
 - 20 seed products across 8 categories (PUBG, Free Fire, Roblox, Netflix, Spotify, PlayStation, Google Play, Amazon, Vodafone, etc.)
+- Mobile-first: hamburger navbar with Sheet drawer (categories, nav links, auth)
+- Shop sidebar hidden on mobile, replaced with filter drawer via button
+- Footer: trust badges (delivery, security, 24/7, support), payment methods, links, copyright
+- Homepage sections: Hero, Stats, Categories (horizontal scroll mobile), Featured Products, How It Works (4 steps), Testimonials (4 cards), Why Choose Us (4 features)
+- Dashboard with tabbed sidebar nav: Overview, Orders, Codes, Wallet, Support, Settings — mobile-responsive via Sheet drawer
 
 ### Tech
 - React 18 + Vite + TypeScript

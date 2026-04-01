@@ -1,0 +1,100 @@
+**Full Ready-to-Copy Prompt for Your Design/Coding Agent:**
+
+You are an expert senior React + Shadcn/UI + Tailwind engineer and cinematic UI/UX designer. Your task is to create a complete, production-ready frontend for a modern Arabic digital top-up & gift card marketplace exactly like https://redeemly.net/ — an online store for buying instant digital codes, game top-ups, telecom recharge, streaming subscriptions, and gift cards (Roblox, PUBG, Free Fire, Netflix, Spotify, Google Play, Steam, PlayStation, Amazon, Vodafone, Turkcell, etc.).
+
+### Project Context (use this exactly):
+The website is called **ريديملي** (Redeemly). It is a premium digital marketplace where users instantly buy and redeem:
+- Game top-ups (PUBG Mobile, Free Fire, Roblox, etc.)
+- Chat & social apps (Imo, Likee, Viber, etc.)
+- Digital stores (Google Play Turkish/American, Apple Store, etc.)
+- Gaming platforms (Xbox, Steam, PlayStation)
+- Music & Movies (Netflix Turkish/American, Spotify American)
+- Electronic payments & shopping cards (Amazon, Payeer, Visa)
+- Telecom & data recharge (Turkey, Syria, Iraq, Lebanon, Saudi Arabia — Vodafone, Turkcell, Syriatel, Asiacell, Zain, STC, etc.)
+- Computer programs (Windows, Office)
+
+The site must feel fast, trustworthy, and premium — perfect for Arab users in Egypt, Saudi, Iraq, etc. Support full Arabic language with perfect RTL layout.
+
+### Required Tech Stack (mandatory):
+- React 18+ (App Router)
+- Shadcn/UI + Tailwind CSS (use only official Shadcn components + Radix)
+- TypeScript
+- Fully responsive (mobile-first — perfect on phones, tablets, desktop)
+- Dark cinematic theme (no light mode)
+
+### Design Style (must be cinematic & premium):
+- Overall vibe: High-end cinematic tech marketplace — dark, dramatic, luxurious like Blade Runner meets modern Arab e-commerce (similar to Noon or Talabat but more premium and digital-focused).
+- Base colors: Deep black/void background (#050505 or #0A0A0A), dark gray cards (#111111), vibrant **Orange** as primary accent (#FF6200 / #F97316 — exact telecom/gaming orange).
+- Secondary accents: Orange gradients, subtle neon orange glows on hover/active buttons, soft orange borders and highlights.
+- Typography: Bold modern sans-serif (Inter or system-ui), large cinematic Arabic-friendly headings, high contrast.
+- Effects: Glassmorphism cards, subtle particle effects or glowing icons in hero, smooth Framer Motion animations, hover neon glows (orange), cinematic depth and shadows.
+- Icons: Lucide React icons only (use Arabic-friendly icons where needed).
+- Feel: Fast, secure, exciting, trustworthy — suitable for instant digital purchases. Add subtle lightning bolt ⚡ accents like the original site.
+
+### Navigation & Layout (fixed for all pages):
+- Top navbar: Logo (ريديملي), Search bar (big and prominent), Categories dropdown, Cart icon with count, Language switch (Arabic/English), Login button (links to /dashboard), User avatar dropdown when logged in.
+- Hero section on homepage only.
+- Main content with generous padding.
+- Mobile: Hamburger menu that opens full-screen drawer with categories.
+- Footer: Links, payment methods icons, trust badges, copyright.
+
+### Pages & Features to Design (create full layouts for each):
+
+1. **Homepage (Landing Page)**  
+   - Full-width cinematic hero: Big title "اشحن منصات الألعاب ⚡" + subtitle "أكثر من 283 منتج • حسومات خاصة للتجار" + orange "ابدأ الآن ⚡" button + background with subtle glowing digital cards/particles.  
+   - Trusted by section (fake counters: 50K+ users, 1M+ orders).  
+   - Categories grid (horizontal scroll on mobile) — clickable cards for Games, Chat Programs, Digital Stores, Gaming Platforms, Music & Movies, Telecom Recharge, etc. (use orange icons).  
+   - Featured Products section (grid of 8 popular items with price, "Instant Delivery" badge).  
+   - How It Works (3-4 cinematic steps with icons).  
+   - Testimonials carousel (Arabic quotes).  
+   - Why Choose Us (trust points: Instant, Secure, 24/7 Support, Best Rates).  
+   - Footer.
+
+2. **Shop / All Products Page**  
+   - Sidebar filters (Category, Country/Region, Price range, Sort by).  
+   - Product grid (responsive cards: image, name, price, "Buy Now" orange button).  
+   - Search works in real-time.  
+   - Pagination.
+
+3. **Product Detail Page**  
+   - Large product image + details.  
+   - Price, description, "Instant delivery to your account".  
+   - Amount selector (for top-ups).  
+   - Big orange "اشترِ الآن" button.  
+   - Related products section.  
+   - Reviews section.
+
+4. **Cart & Checkout**  
+   - Clean cart page with items, totals, promo code.  
+   - One-page checkout with payment methods (fake for now: Credit card, Fawry, Vodafone Cash, etc.).  
+   - Order summary sidebar.
+
+5. **Dashboard (after login)**  
+   - Sidebar navigation: My Orders, Balance/Wallet, My Codes, Support, Settings.  
+   - Overview: Recent orders, wallet balance, quick top-up buttons.  
+   - Orders table (with status: Completed / Pending).  
+   - Similar cinematic style to the SMS dashboard you built earlier (orange accents).
+
+6. **Login / Register Pages**  
+   - Cinematic full-screen with orange glow.  
+   - Phone number + OTP login (common in Arab markets) + email option.
+
+### Additional Requirements:
+- 100% RTL support for Arabic (Tailwind RTL classes).
+- All text in Arabic (provide both Arabic + English strings so I can switch easily).
+- Realistic mock data (use the exact categories and example products from redeemly.net like PUBG Mobile, Roblox, Netflix Turkish, Vodafone Turkey, etc.).
+- Loading skeletons with orange accents.
+- Add subtle confetti or success animation when "buying".
+- Fast performance — use React Server Components where possible.
+- Include a style guide at the top: exact colors, spacing, button styles, card styles.
+
+### Deliver:
+1. Complete style guide (colors, typography, shadows, glassmorphism rules).
+2. Folder structure suggestion.
+3. Full code for: Navbar, Hero, Category Card, Product Card, and the complete Homepage.
+4. Ready-to-copy Shadcn components for the whole site.
+5. Recommendations for state management (Zustand + TanStack Query) and fake backend data.
+
+Make it look extremely premium, cinematic, and 100% matching the vibe and functionality of https://redeemly.net/ but upgraded to modern React + Shadcn standards. Use primary orange color #FF6200 everywhere for buttons and accents.
+
+Start now and deliver the full design system + code.
