@@ -122,3 +122,39 @@
   box-shadow: 0 0 20px rgba(255, 98, 0, 0.4);
   transition: box-shadow 0.3s ease;
 }
+
+/* ── Custom Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: hsl(0 0% 6%);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb {
+  background: hsl(24 100% 50% / 0.45);
+  border-radius: 999px;
+  transition: background 0.2s ease;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(24 100% 50% / 0.8);
+}
+::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: hsl(24 100% 50% / 0.4) hsl(0 0% 6%);
+}
+
+/* Hide scrollbar utility (used for horizontal scroll strips) */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
